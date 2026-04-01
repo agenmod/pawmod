@@ -71,7 +71,7 @@ export function renderBadgeSvg(username: string, pet: Pet): string {
   ${statBars}
 
   <text x="${W / 2}" y="${H - 10}" fill="#475569" font-family="'Courier New',monospace" font-size="9" text-anchor="middle">
-    devpet.dev · your GitHub username = your unique pet
+    pawmod.com · your GitHub username = your unique pet
   </text>
 </svg>`;
 }

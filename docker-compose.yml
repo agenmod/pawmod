@@ -7,4 +7,4 @@ services:
       - "3011:3000"
     environment:
       - NODE_ENV=production
-      - NEXT_PUBLIC_SITE_URL=https://devpet.pawmod.com
+      - NEXT_PUBLIC_SITE_URL=https://pawmod.com

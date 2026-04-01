@@ -26,13 +26,13 @@ npm run dev
 Add this to your `README.md`:
 
 ```markdown
-[![DevPet](https://devpet.dev/api/badge/YOUR_USERNAME)](https://devpet.dev/pet/YOUR_USERNAME)
+[![DevPet](https://pawmod.com/api/badge/YOUR_USERNAME)](https://pawmod.com/pet/YOUR_USERNAME)
 ```
 
 Mini badge:
 
 ```markdown
-[![DevPet](https://devpet.dev/api/badge/YOUR_USERNAME?style=mini)](https://devpet.dev/pet/YOUR_USERNAME)
+[![DevPet](https://pawmod.com/api/badge/YOUR_USERNAME?style=mini)](https://pawmod.com/pet/YOUR_USERNAME)
 ```
 
 ## How It Works

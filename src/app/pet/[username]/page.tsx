@@ -37,7 +37,7 @@ export default function PetPage({
   const peak = peakStat(pet);
 
   const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://devpet.dev";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://pawmod.com";
   const badgeUrl = `${siteUrl}/api/badge/${username}`;
   const mdSnippet = `[![DevPet](${badgeUrl})](${siteUrl}/pet/${username})`;
 
