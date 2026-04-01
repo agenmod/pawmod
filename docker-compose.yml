@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    container_name: devpet
+    restart: always
+    ports:
+      - "3011:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_SITE_URL=https://devpet.pawmod.com
